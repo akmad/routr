@@ -14,13 +14,13 @@
     "@routr/crypto": "workspace:*",
     "@routr/protocol": "workspace:*",
     "idb": "^8.0.1",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.1.7",
-    "@types/react": "^19.1.4",
+    "@types/react": "^19.2.16",
     "@types/react-dom": "^19.1.4",
     "@vitejs/plugin-react": "^4.5.1",
     "tailwindcss": "^4.1.7",
