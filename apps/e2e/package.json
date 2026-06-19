@@ -8,7 +8,7 @@
     "e2e:ui": "playwright test --ui"
   },
   "devDependencies": {
-    "@playwright/test": "^1.52.0",
+    "@playwright/test": "^1.61.0",
     "@routr/crypto": "workspace:*",
     "@routr/protocol": "workspace:*",
     "typescript": "^5.8.3"
