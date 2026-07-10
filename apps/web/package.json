@@ -14,14 +14,14 @@
   "dependencies": {
     "@routr/crypto": "workspace:*",
     "@routr/protocol": "workspace:*",
-    "@tanstack/react-router": "^1.114.0",
+    "@tanstack/react-router": "^1.170.17",
     "idb": "^8.0.1",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.7",
-    "@types/react": "^19.1.4",
+    "@types/react": "^19.2.17",
     "@types/react-dom": "^19.1.4",
     "@vitejs/plugin-react": "^4.5.1",
     "fake-indexeddb": "^6.0.0",
