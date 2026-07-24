@@ -13,13 +13,13 @@
     "db:migrate": "tsx src/db/migrate.ts"
   },
   "dependencies": {
-    "@hono/node-server": "^1.13.7",
+    "@hono/node-server": "^1.19.15",
     "@hono/node-ws": "^1.0.5",
     "@routr/crypto": "workspace:*",
     "@routr/protocol": "workspace:*",
     "better-sqlite3": "^11.5.0",
-    "drizzle-orm": "^0.36.3",
-    "hono": "^4.6.10",
+    "drizzle-orm": "^0.45.2",
+    "hono": "^4.12.32",
     "pino": "^9.5.0",
     "valibot": "^0.42.1"
   },
